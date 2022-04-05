@@ -10,3 +10,8 @@ https://times.hrbrain.co.jp/entry/2020/12/17/nestjs-docker-optimize
 https://blog.inductor.me/entry/alpine-not-recommended
 
 https://zenn.dev/necocoa/articles/nestjs-docker
+
+
+devはdockerは使わなずにyarn:startで行う<br>
+* フロントのためにyarnとnodeを入れるからdockerを作る必要ない
+* デバッグ実行が大変
