@@ -1,0 +1,1 @@
+https://github.com/fivethree-team/nestjs-prisma-starter
