@@ -14,3 +14,5 @@ envは
 * .env.staging
 * .env.production<br>
 を登録
+
+本番環境で.env.productionとの差分読み込みを行いたいが、["node", "dist/src/main"]で開始するためにはdotenvは使えないため、.env.productionはすべての情報を記述し、本番環境デプロイ時に.envとしてファイルを作成する
