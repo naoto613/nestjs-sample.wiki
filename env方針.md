@@ -4,8 +4,9 @@ gpgを使って暗号化し、git secretsに暗号キーを置いておいて毎
 1Passにも暗号キー置いておいて、ローカルでやるときはそれを使って解除。更新したいときはそれを使って変換。gitignoreにも入れておく。
 
 
-https://zenn.dev/uttk/articles/6f2ef8571dbebe
-これでenvの設定をする
+https://qiita.com/ozaki25/items/3e2cf94f29bd0edc1979
+
+dotenvでenvの設定をする
 
 envは
 * .env.development
