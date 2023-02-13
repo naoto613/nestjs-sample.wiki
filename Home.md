@@ -45,3 +45,6 @@ const bigList = [...Array(5000)].map((_, i) => {
         console.log('厳しいね');
       });
     }
+
+![img_0918](https://user-images.githubusercontent.com/63158122/218357997-7844d06d-b946-4cbf-b1d0-419246ff766e.png)
+![img_0919](https://user-images.githubusercontent.com/63158122/218358011-a82b50a7-17b9-46ca-b517-93ba41b04adb.png)
